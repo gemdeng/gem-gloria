@@ -1,0 +1,16 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器与临时文件
+*.tmp
+*.tmp.*
+*.bak
+*.log
+*~
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
