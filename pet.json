@@ -1,7 +1,7 @@
 {
-  "id": "gem-gloria",
-  "displayName": "GLORIA",
-  "description": "身披灰烬婚纱，以歌声陪伴每一次创作与等待。",
+  "id": "gem-gloria-q",
+  "displayName": "GLORIA Q",
+  "description": "身披灰烬婚纱、手持金色麦克风的邓紫棋 Q 版歌手宠物。",
   "spritesheetPath": "spritesheet.webp",
   "spriteVersionNumber": 2
 }

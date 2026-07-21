@@ -1,6 +1,6 @@
-# GLORIA Codex Pet
+# GLORIA Q Codex Pet
 
-一个以邓紫棋舞台形象为灵感、面向 Codex Desktop 的动态桌面宠物。
+一个以邓紫棋舞台形象为灵感、面向 Codex Desktop 的精致 Q 版动态桌面宠物。
 
 [![许可：CC BY-NC-SA 4.0](https://img.shields.io/badge/许可-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
@@ -9,10 +9,10 @@
 ## 特色
 
 - 以 `I AM GLORIA` 灰烬婚纱舞台造型为主要视觉灵感。
-- 正常成年动漫人物比例，不使用大头或幼态化设计。
+- 采用约 `2.5` 头身的成年动漫 Q 版比例，在可爱轮廓中保留自然杏眼、脸型、长卷发和舞台气质。
 - 九种 Codex 状态动画，以及完整的十六方向注视动作。
 - 金色麦克风贯穿所有状态；演唱、哭泣、跳跃和钢琴审阅均有独立动作设计。
-- `running-left` 与 `running-right` 使用严格镜像动作，拖拽反馈保持一致。
+- 左右拖拽都使用后仰、刹车小步和发纱滞后的反抗动作，并分别绘制以保证方向和边缘完整。
 - 根目录直接提供 Codex Desktop 所需的 `pet.json` 与 `spritesheet.webp`。
 
 ## 动画预览
@@ -37,21 +37,21 @@
 
 ```powershell
 $codexHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" }
-$petDir = Join-Path $codexHome "pets\gem-gloria"
+$petDir = Join-Path $codexHome "pets\gem-gloria-q"
 
 New-Item -ItemType Directory -Path $petDir -Force | Out-Null
 Copy-Item -LiteralPath ".\pet.json" -Destination (Join-Path $petDir "pet.json") -Force
 Copy-Item -LiteralPath ".\spritesheet.webp" -Destination (Join-Path $petDir "spritesheet.webp") -Force
 ```
 
-安装后重启 Codex Desktop，然后在“设置 → 外观（Appearance）→ Pets”中选择 `GLORIA`。
+安装后重启 Codex Desktop，然后在“设置 → 外观（Appearance）→ Pets”中选择 `GLORIA Q`。
 
 ### 手动安装
 
 1. 找到 Codex 用户目录；未设置 `CODEX_HOME` 时，通常是用户主目录下的 `.codex`。
-2. 创建 `pets/gem-gloria` 目录。
+2. 创建 `pets/gem-gloria-q` 目录。
 3. 将仓库根目录的 `pet.json` 和 `spritesheet.webp` 一起复制进去。
-4. 重启 Codex Desktop 并选择 `GLORIA`。
+4. 重启 Codex Desktop 并选择 `GLORIA Q`。
 
 不要只复制其中一个文件；配置与图集必须成对存在。
 
@@ -81,7 +81,7 @@ Copy-Item -LiteralPath ".\spritesheet.webp" -Destination (Join-Path $petDir "spr
 1. 注明原作者 `gemdeng`，并链接到你取得本项目的原始仓库页面。
 2. 清楚标明你做过哪些修改，不得冒充原作者或官方版本。
 3. 继续采用 `CC BY-NC-SA 4.0` 许可。
-4. 为修改版更换独立的宠物 ID，避免覆盖原版 `gem-gloria`。
+4. 为修改版更换独立的宠物 ID，避免覆盖本版 `gem-gloria-q` 或普通比例版 `gem-gloria`。
 
 图集必须保持 `1536×2288`、`8×11`、单格 `192×208`，并在 `pet.json` 中保留 `spriteVersionNumber: 2`。详细约束见 [DESIGN_SPEC.md](DESIGN_SPEC.md)。
 
