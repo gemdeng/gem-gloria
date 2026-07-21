@@ -6,6 +6,30 @@
 
 > 本项目由邓紫棋粉丝独立创作，并非邓紫棋本人、其团队或 OpenAI 发布、授权或背书的官方项目。
 
+## 版本选择
+
+本仓库使用分支保存可独立安装的不同造型。默认分支 `main` 同时承担经典版发布和版本目录；切换到目标分支后，分支根目录中的 `pet.json` 与 `spritesheet.webp` 就是该版本的完整运行包。
+
+| 版本 | 分支 | 宠物 ID | 视觉特点 | 入口 |
+| --- | --- | --- | --- | --- |
+| 经典版 | `main` | `gem-gloria` | 正常成年动漫比例，强调舞台人物还原 | 当前页面 |
+| Q 版 | `Q` | `gem-gloria-q` | 约 2.5 头身的成年精致 Q 版，保留灰烬婚纱、长卷发与金色麦克风 | [查看 Q 版与全部动画](https://github.com/gemdeng/gem-gloria/tree/Q) |
+
+### Q 版预览
+
+<p>
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Q/assets/previews/idle.gif" width="150" alt="GLORIA Q 待机打瞌睡动画">
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Q/assets/previews/failed.gif" width="150" alt="GLORIA Q 瀑布泪动画">
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Q/assets/previews/review.gif" width="150" alt="GLORIA Q 钢琴翻谱动画">
+</p>
+
+### 后续版本管理约定
+
+- 保留现有 `main` 与 `Q` 分支；新增造型统一使用 `variant/<简短英文名>`，例如 `variant/pixel` 或 `variant/red-stage`。
+- 每个版本分支的根目录都保持可直接安装，并使用独立宠物 ID：`gem-gloria-<版本名>`，这样多个版本可以同时存在。
+- 每新增一个版本，都在本节版本表中增加入口、宠物 ID、特点和跨分支预览，确保 GitHub 默认页面始终能发现全部版本。
+- 分支表示不同造型；Git 标签与 GitHub Release 只用于冻结具体发布版本，例如 `classic-v1.0.0`、`q-v1.0.0`，不要拿标签代替版本目录。
+
 ## 特色
 
 - 以 `I AM GLORIA` 灰烬婚纱舞台造型为主要视觉灵感。
