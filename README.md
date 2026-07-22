@@ -14,6 +14,7 @@
 | --- | --- | --- | --- | --- |
 | 经典版 | `main` | `gem-gloria` | 正常成年动漫比例，强调舞台人物还原 | 当前页面 |
 | Q 版 | `Q` | `gem-gloria-q` | 约 2.5 头身的成年精致 Q 版，保留灰烬婚纱、长卷发与金色麦克风 | [查看 Q 版与全部动画](https://github.com/gemdeng/gem-gloria/tree/Q) |
+| QIU 秋 | `Qiu` | `gem-gloria-qiu` | 约 2.5 头身的成年精致 Q 版，以《启示录》世界观角色秋为核心，保留白帽、启示镜与黑色连帽衫 | [查看 QIU 秋与全部动画](https://github.com/gemdeng/gem-gloria/tree/Qiu) |
 
 ### Q 版预览
 
@@ -23,12 +24,22 @@
   <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Q/assets/previews/review.gif" width="150" alt="GLORIA Q 钢琴翻谱动画">
 </p>
 
+### QIU 秋预览
+
+秋穿行于虚拟与现实之间，在爱与选择中寻找真实的自己，也陪你走出属于自己的启示之路。该分支使用独立设计的九种状态与十六方向动画，并始终保留启示镜造型。
+
+<p>
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Qiu/assets/previews/idle.gif" width="150" alt="QIU 秋待机动画">
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Qiu/assets/previews/jumping.gif" width="150" alt="QIU 秋拥抱天空跳跃动画">
+  <img src="https://raw.githubusercontent.com/gemdeng/gem-gloria/Qiu/assets/previews/running.gif" width="150" alt="QIU 秋工作动画">
+</p>
+
 ### 后续版本管理约定
 
-- 保留现有 `main` 与 `Q` 分支；新增造型统一使用 `variant/<简短英文名>`，例如 `variant/pixel` 或 `variant/red-stage`。
+- 保留现有 `main`、`Q` 与 `Qiu` 分支；新增造型统一使用 `variant/<简短英文名>`，例如 `variant/pixel` 或 `variant/red-stage`。
 - 每个版本分支的根目录都保持可直接安装，并使用独立宠物 ID：`gem-gloria-<版本名>`，这样多个版本可以同时存在。
 - 每新增一个版本，都在本节版本表中增加入口、宠物 ID、特点和跨分支预览，确保 GitHub 默认页面始终能发现全部版本。
-- 分支表示不同造型；Git 标签与 GitHub Release 只用于冻结具体发布版本，例如 `classic-v1.0.0`、`q-v1.0.0`，不要拿标签代替版本目录。
+- 分支表示不同造型；Git 标签与 GitHub Release 只用于冻结具体发布版本，例如 `classic-v1.0.0`、`q-v1.0.0`、`qiu-v1.0.0`，不要拿标签代替版本目录。
 
 ## 特色
 
